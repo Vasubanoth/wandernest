@@ -5,7 +5,7 @@
 | 1 | Live dashboard (view) and data source (edit) | Dashboard: `[Streamlit URL]` · Google Sheet: `[Sheet URL]` · setup steps in `README.md` |
 | 2 | Data log and "Issues & fixes" page | `docs/data_log.md` and `docs/issues_and_fixes.md` (both also live in the dashboard tabs *Data quality log* and *Issues & fixes*) |
 | 3 | Strategy deck (12 slides) | `[deck link / PDF]` |
-| 4 | Code and SQL | This folder: `pipeline/clean.sql`, `pipeline/pipeline.py`, `pipeline/export_data_log.py`, `app.py` |
+| 4 | Code and SQL | https://github.com/Vasubanoth/wandernest — `pipeline/clean.sql`, `pipeline/pipeline.py`, `pipeline/export_data_log.py`, `app.py` |
 | 5 | Note on tools and AI | `docs/tools_note.md` |
 
 **Headline.** Paid media earned ₹23.97 cr of net margin on ₹11.39 cr of spend in Jan–Nov 2026 (2.10×).
