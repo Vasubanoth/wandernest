@@ -2,7 +2,7 @@
 
 | # | Deliverable | Where |
 |---|---|---|
-| 1 | Live dashboard (view) and data source (edit) | Dashboard: `[Streamlit URL]` · Google Sheet: `[Sheet URL]` · setup steps in `README.md` |
+| 1 | Live dashboard (view) and data source (edit) | Dashboard: `[Streamlit URL]` · raw data in Google Sheets (edit a cell, then press *Reload data now*): [ad spend](https://docs.google.com/spreadsheets/d/1AXmWsAjF19J6pyoloINR1cy6_j61MLh1TGlKNvA_D8U/edit#gid=1383328487) · [leads](https://docs.google.com/spreadsheets/d/1pN38l8b9lDJyh-HXhP7ckYFSKM899ZmoVP7CmLd46dg/edit#gid=465012999) · [bookings](https://docs.google.com/spreadsheets/d/1zNjre0cGTjseasxbbKi7RwJ0ijCvvzCXD9Heyt8VkjI/edit#gid=941859759) · setup steps in `README.md` |
 | 2 | Data log and "Issues & fixes" page | `docs/data_log.md` and `docs/issues_and_fixes.md` (both also live in the dashboard tabs *Data quality log* and *Issues & fixes*) |
 | 3 | Strategy deck (12 slides) | `[deck link / PDF]` |
 | 4 | Code and SQL | https://github.com/Vasubanoth/wandernest — `pipeline/clean.sql`, `pipeline/pipeline.py`, `pipeline/export_data_log.py`, `app.py` |

@@ -33,6 +33,9 @@ With no `secrets.toml`, the app reads the local CSVs in `../Growth_Associate_Ass
    (`leads.csv` is 43 MB, about 4M cells, which is under the 10M-cell limit. The upload takes a minute or two.)
 4. Click **Share**, then set *General access: Anyone with the link → Viewer*. Add the reviewers as **Editors**.
 5. Copy the sheet ID from the URL, plus each tab's `gid=` number, into `.streamlit/secrets.toml` (see `secrets.toml.example`).
+   Three separate spreadsheets (one per table) also work: set `sheet_id_ads`, `sheet_id_leads` and `sheet_id_bookings` instead of one `sheet_id`.
+
+**Note:** a Sheets import trims trailing spaces and rewrites `1520.0` as `1520`. The values are the same, so the cleaned numbers do not change. Only check A2 (trailing spaces) reads lower than it does on the original CSVs.
 
 ## Deploy (Streamlit Community Cloud, free)
 1. Push this `wandernest/` folder to a GitHub repo. `secrets.toml` is git-ignored.

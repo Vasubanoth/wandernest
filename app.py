@@ -78,9 +78,11 @@ def _source() -> Source:
         sec = st.secrets.get("gsheet", None)
     except Exception:
         sec = None
-    if sec and sec.get("sheet_id"):
-        return Source(kind="gsheet", sheet_id=sec["sheet_id"],
-                      gids={"ads": str(sec["gid_ads"]), "leads": str(sec["gid_leads"]), "bookings": str(sec["gid_bookings"])})
+    if sec and (sec.get("sheet_id") or sec.get("sheet_id_ads")):
+        keys = ("ads", "leads", "bookings")
+        return Source(kind="gsheet", sheet_id=sec.get("sheet_id"),
+                      sheet_ids={k: sec.get(f"sheet_id_{k}") for k in keys},
+                      gids={k: str(sec.get(f"gid_{k}", "0")) for k in keys})
     return local_source()
 
 

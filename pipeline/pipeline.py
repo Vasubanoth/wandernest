@@ -24,8 +24,9 @@ TABLES = {"ads": "ad_spend_daily", "leads": "leads", "bookings": "bookings"}
 @dataclass
 class Source:
     kind: str                 # "gsheet" or "local"
-    sheet_id: str | None = None
-    gids: dict | None = None  # {"ads": "0", "leads": "123", "bookings": "456"}
+    sheet_id: str | None = None   # one spreadsheet holding all three tabs, or ...
+    gids: dict | None = None      # {"ads": "0", "leads": "123", "bookings": "456"}
+    sheet_ids: dict | None = None  # ... one spreadsheet per table: {"ads": "<id>", "leads": "<id>", "bookings": "<id>"}
     folder: str | None = None
 
 
@@ -40,7 +41,8 @@ def load_raw(src: Source) -> dict[str, pd.DataFrame]:
     out = {}
     for key, fname in TABLES.items():
         if src.kind == "gsheet":
-            url = (f"https://docs.google.com/spreadsheets/d/{src.sheet_id}/export"
+            sid = (src.sheet_ids or {}).get(key) or src.sheet_id
+            url = (f"https://docs.google.com/spreadsheets/d/{sid}/export"
                    f"?format=csv&gid={src.gids[key]}")
             with urllib.request.urlopen(url, timeout=120) as r:
                 out[key] = _read_csv_text(io.BytesIO(r.read()))
