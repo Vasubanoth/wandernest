@@ -1,0 +1,28 @@
+<section id="appendix">
+<p class="eyebrow">Appendix</p>
+<h2>How this was built, and what I don’t know</h2>
+<div style="display:flex; gap:48px;">
+<div style="flex:1; display:flex; flex-direction:column; gap:18px;">
+<h3>Data and links</h3>
+<p class="small"><b class="strong">Live dashboard:</b> [dashboard URL] · <b class="strong">Data source (edit):</b> [Google Sheet URL] · <b class="strong">Code and SQL:</b> [repo URL]</p>
+<p class="small">The cleaning runs as SQL on every refresh: <b class="strong">30 issues logged</b> with rows and ₹. The biggest: Google spend billed in USD from October (understated ₹1.15 cr until converted), 9,000 duplicate leads, 6,250 double-submits, 500 test leads, 8,802 untagged leads recovered, revenue keyed 100× too high, and a 4-day CRM outage.</p>
+<h3>What I don’t know</h3>
+<p class="small">The exact USD billing rate (₹88, worked out from CPC). Whether cancelled bookings’ negative margins are real losses (treated as ₹0; if they are losses, ROAS falls ~10%). What affiliates cost. How much of brand search is truly extra (test 3). How fast returns fade above 1.5× spend.</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:10px;">
+<h3>Sources</h3>
+<p class="small">wtm.com — WTM Spotlight India research (Nov 2026)</p>
+<p class="small">skift.com — Vietnam’s Indian travel boom (17 Nov 2026)</p>
+<p class="small">thestar.com.my — Japan 2027 sakura forecast (17 Dec 2026)</p>
+<p class="small">businesstoday.in — December seat cuts, OAG (8 Dec 2026)</p>
+<p class="small">news.thrillophilia.com — domestic surge report (Mar 2026)</p>
+<p class="small">forbesindia.com — West Asia flight recovery (2026)</p>
+<p class="small">eeas.europa.eu — Schengen cascade rules for Indians</p>
+<p class="small">visitthailandtoday.com — Thailand 30-day rule (verify with embassy)</p>
+<p class="small">kesari.in, sotc.in/press-room, afaqs.com — competitor offers</p>
+<p class="small">officeholidays.com — India 2027 holidays</p>
+</div>
+</div>
+<p class="footer">Built with Python, DuckDB SQL and Streamlit; AI help (Claude) for code, analysis checks and drafting. Every number was recomputed from the cleaned data.</p>
+<aside>This slide is for questions. If someone asks “how do you know?”, the dashboard and the data log hold every number with how it was found. The “what I don’t know” list is deliberate. The biggest open question for the forecast is how fast returns fade at higher spend. The biggest open question for the data is whether cancelled bookings are real losses, which is a quick question for finance.</aside>
+</section>
